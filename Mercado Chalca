@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página en GitHub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #0078d7, #00b7ff);
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    main {
+      padding: 40px;
+    }
+    button {
+      background: white;
+      color: #0078d7;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #e0e0e0;
+    }
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a Mi Página Web</h1>
+    <p>Creada con Visual Studio Code y alojada en GitHub Pages 🚀</p>
+  </header>
+
+  <main>
+    <p>Esta página fue creada completamente desde cero usando HTML, CSS y JavaScript.</p>
+    <button onclick="saludar()">Haz clic para saludar</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Mi Proyecto en GitHub</p>
+  </footer>
+
+  <script>
+    function saludar() {
+      alert("¡Hola desde GitHub Pages! 😄");
+    }
+  </script>
+</body>
+</html>
